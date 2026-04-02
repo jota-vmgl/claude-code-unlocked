@@ -1,0 +1,30 @@
+# Editor and IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Security: Never commit environment variables!
+.env
+*.env.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Personal projects
+projetos/
+test_result.txt
+*.bak
+*.tmp
+
+# Claude Code internal files
+.claude/
+CLAUDE.md
